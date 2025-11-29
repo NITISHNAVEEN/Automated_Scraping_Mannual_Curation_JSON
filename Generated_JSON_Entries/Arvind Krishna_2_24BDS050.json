@@ -1,0 +1,13 @@
+{
+  "Role_Model_Name": "Arvind Krishna",
+  "Role_Model_Context": "CEO of IBM, pivoting the company to B2B AI solutions.",
+  "Situation_Faced": "Resisting the immense industry pressure to build massive, expensive 'foundation models' like GPT-4 to compete with OpenAI and Google.",
+  "Challenge_Narrative": "While competitors raced to build trillion-parameter models, Krishna faced the dilemma of following the hype or sticking to business logic. He argued that for high-stakes business tasks, massive generalist models are inefficient and too expensive.",
+  "Mental_Health_Themes": ["public_pressure", "stress_management"],
+  "Coping_Strategies_Used": ["critical_thinking", "value_alignment"],
+  "Key Action Taken": "He directed IBM to build 'fit-for-purpose' models that are smaller, cheaper, and more accurate for specific tasks, rather than generalist models that try to know everything.",
+  "Key_Quote_or_Insight": "If I'd like to control a blast furnace, it needs to be correct 100% of the time... It's not a generalist machine that decided to somehow intuit Moby Dick to come up with its answer.",
+  "Summary_Psychological": "This illustrates 'intellectual autonomy'—the capacity to think independently and resist the bandwagon effect (herd mentality) in high-pressure industries. He prioritized practical utility over popularity.",
+  "Outcome Resolution": "This strategy allowed IBM to reduce costs significantly (by 90% in some cases) while providing higher accuracy for critical business clients.",
+  "Source_Reference": "ArvindKrishna_AI_Quantum_talk_time.txt"
+}
